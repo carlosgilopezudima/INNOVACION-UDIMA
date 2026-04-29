@@ -1,0 +1,10 @@
+{
+  "name": "Simulador de Práctica Clínica: Mateo R.",
+  "description": "Una herramienta interactiva para que estudiantes de psicología practiquen entrevistas clínicas con un paciente IA complejo (Mateo R.), permitiendo el análisis de mecanismos de defensa y estilos de apego.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "AI-powered Clinical Simulation",
+    "Metacognitive Analysis Tracking",
+    "Session Export"
+  ]
+}
